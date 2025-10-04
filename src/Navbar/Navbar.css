@@ -1,0 +1,17 @@
+.navbarcontainer{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:20px 40px;
+    margin-bottom: 50px;
+}
+
+.nav-links{
+    display:flex;
+    gap:50px;  
+}
+.nav-links a{
+    text-decoration: none;
+    font-size: 20px;
+    color: blue;
+}
